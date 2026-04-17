@@ -1,0 +1,6 @@
+.apply-section-title { font-family: 'Syne',sans-serif; font-weight: 700; font-size: 0.72rem; color: #00C9A7; letter-spacing: 1.5px; margin-bottom: 1rem; text-transform: uppercase; border-bottom: 1px solid rgba(0,201,167,0.1); padding-bottom: 0.5rem; }
+.success-screen { text-align: center; padding: 4rem 2rem; }
+.success-icon { font-size: 4rem; margin-bottom: 1.2rem; }
+.success-screen h2 { font-family: 'Syne',sans-serif; font-weight: 800; font-size: 1.8rem; margin-bottom: 1rem; }
+.success-screen p { color: #A8BDD0; line-height: 1.6; max-width: 400px; margin: 0 auto; }
+.success-actions { display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap; }

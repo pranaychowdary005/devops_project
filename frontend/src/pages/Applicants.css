@@ -1,0 +1,25 @@
+.filter-tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
+.filter-tab { padding: 0.5rem 1rem; border-radius: 8px; background: #162336; border: 1px solid rgba(255,255,255,0.07); color: #7A93B0; font-size: 0.82rem; font-weight: 500; cursor: pointer; transition: all .2s; font-family: 'DM Sans',sans-serif; }
+.filter-tab:hover { border-color: rgba(0,201,167,0.3); color: #E8EDF4; }
+.filter-tab.active { background: rgba(0,201,167,0.1); border-color: rgba(0,201,167,0.35); color: #00C9A7; }
+.applicants-list { display: flex; flex-direction: column; gap: 0.8rem; }
+.applicant-card { padding: 0; overflow: hidden; }
+.applicant-summary { display: flex; align-items: center; gap: 1rem; padding: 1.3rem 1.5rem; cursor: pointer; transition: background .15s; user-select: none; }
+.applicant-summary:hover { background: rgba(255,255,255,0.02); }
+.applicant-avatar { width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0; background: rgba(0,201,167,0.12); border: 1px solid rgba(0,201,167,0.25); display: flex; align-items: center; justify-content: center; font-family: 'Syne',sans-serif; font-weight: 800; font-size: 1.1rem; color: #00C9A7; }
+.applicant-basic { flex: 1; min-width: 0; }
+.applicant-name { font-family: 'Syne',sans-serif; font-weight: 700; font-size: 0.98rem; margin-bottom: 0.25rem; }
+.applicant-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.78rem; color: #7A93B0; }
+.applicant-details { padding: 1.5rem; border-top: 1px solid rgba(255,255,255,0.07); background: rgba(0,0,0,0.15); }
+.detail-block-title { font-size: 0.7rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #00C9A7; margin-bottom: 0.5rem; }
+.applicant-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,0.05); }
+.status-update { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.status-btn { padding: 0.35rem 0.8rem; border-radius: 6px; font-size: 0.75rem; font-weight: 500; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: #7A93B0; cursor: pointer; transition: all .15s; font-family: 'DM Sans',sans-serif; }
+.status-btn:hover { background: rgba(255,255,255,0.1); color: #E8EDF4; }
+.active-status-pending     { background: rgba(245,166,35,0.15)  !important; color: #F5A623 !important; border-color: rgba(245,166,35,0.3)  !important; }
+.active-status-reviewed    { background: rgba(96,165,250,0.15)  !important; color: #60A5FA !important; border-color: rgba(96,165,250,0.3)  !important; }
+.active-status-shortlisted { background: rgba(34,197,94,0.15)   !important; color: #22C55E !important; border-color: rgba(34,197,94,0.3)   !important; }
+.active-status-rejected    { background: rgba(255,107,107,0.15) !important; color: #FF6B6B !important; border-color: rgba(255,107,107,0.3) !important; }
+@media (max-width: 768px) {
+  .applicant-summary { flex-wrap: wrap; }
+}

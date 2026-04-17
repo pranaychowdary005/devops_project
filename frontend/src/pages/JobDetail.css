@@ -1,0 +1,29 @@
+.job-detail-layout { display: grid; grid-template-columns: 1fr 320px; gap: 1.5rem; align-items: start; }
+.job-detail-main { display: flex; flex-direction: column; gap: 1.2rem; }
+.job-detail-header { padding: 2rem; }
+.jd-header-top { display: flex; gap: 1.2rem; margin-bottom: 1.5rem; align-items: flex-start; }
+.jd-logo-placeholder { width: 64px; height: 64px; border-radius: 14px; flex-shrink: 0; background: rgba(0,201,167,0.1); border: 1px solid rgba(0,201,167,0.2); display: flex; align-items: center; justify-content: center; font-family: 'Syne',sans-serif; font-weight: 800; font-size: 1.5rem; color: #00C9A7; }
+.jd-title { font-family: 'Syne',sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: -0.5px; margin-bottom: 0.3rem; }
+.jd-company { color: #7A93B0; font-size: 0.92rem; margin-bottom: 0.8rem; }
+.jd-badges { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.jd-apply-btn { width: 100%; justify-content: center; padding: 0.9rem; font-size: 1rem; margin-top: 0.5rem; }
+.detail-section-title { font-family: 'Syne',sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: 1rem; color: #E8EDF4; }
+.job-images-main { border-radius: 10px; overflow: hidden; margin-bottom: 0.8rem; }
+.job-img-main { width: 100%; max-height: 320px; object-fit: cover; display: block; }
+.job-images-thumbs { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.job-img-thumb { width: 72px; height: 52px; object-fit: cover; border-radius: 6px; cursor: pointer; border: 2px solid transparent; opacity: 0.6; transition: all .2s; }
+.job-img-thumb.active,.job-img-thumb:hover { border-color: #00C9A7; opacity: 1; }
+.detail-text { color: #A8BDD0; font-size: 0.9rem; line-height: 1.75; }
+.requirements-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+.requirements-list li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.9rem; color: #A8BDD0; }
+.req-dot { width: 6px; height: 6px; border-radius: 50%; background: #00C9A7; flex-shrink: 0; margin-top: 0.45rem; }
+.job-detail-sidebar { display: flex; flex-direction: column; gap: 1.2rem; position: sticky; top: 5.5rem; }
+.overview-list { display: flex; flex-direction: column; }
+.overview-item { display: flex; justify-content: space-between; align-items: center; padding: 0.65rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.85rem; }
+.overview-item:last-child { border-bottom: none; }
+.ov-label { color: #7A93B0; }
+.ov-highlight { color: #00C9A7; font-weight: 600; }
+@media (max-width: 900px) {
+  .job-detail-layout { grid-template-columns: 1fr; }
+  .job-detail-sidebar { position: static; }
+}

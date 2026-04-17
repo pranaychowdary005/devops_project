@@ -1,0 +1,21 @@
+.navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 2.5rem; background: rgba(13,27,42,0.95); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(0,201,167,0.12); }
+.navbar-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.35rem; color: #00C9A7; text-decoration: none; }
+.navbar-logo span { color: #E8EDF4; }
+.navbar-links { display: flex; align-items: center; gap: 1.8rem; }
+.navbar-links a { color: #7A93B0; text-decoration: none; font-size: 0.88rem; font-weight: 500; transition: color .2s; }
+.navbar-links a:hover { color: #E8EDF4; }
+.navbar-links a.active-link { color: #00C9A7; }
+.navbar-user { display: flex; align-items: center; gap: 0.6rem; }
+.user-avatar { width: 32px; height: 32px; border-radius: 50%; background: rgba(0,201,167,0.15); border: 1px solid rgba(0,201,167,0.3); display: flex; align-items: center; justify-content: center; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.85rem; color: #00C9A7; }
+.user-name { font-size: 0.88rem; font-weight: 500; color: #E8EDF4; }
+.user-role-badge { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; padding: 0.18rem 0.55rem; border-radius: 100px; }
+.user-role-badge.student   { background: rgba(0,201,167,0.12);  color: #00C9A7; border: 1px solid rgba(0,201,167,0.25); }
+.user-role-badge.recruiter { background: rgba(245,166,35,0.12); color: #F5A623; border: 1px solid rgba(245,166,35,0.25); }
+.hamburger { display: none; flex-direction: column; gap: 4px; background: none; border: none; cursor: pointer; padding: 4px; }
+.hamburger span { display: block; width: 22px; height: 2px; background: #E8EDF4; border-radius: 2px; }
+@media (max-width: 768px) {
+  .navbar { padding: 1rem 1.2rem; }
+  .hamburger { display: flex; }
+  .navbar-links { display: none; flex-direction: column; align-items: flex-start; position: absolute; top: 100%; left: 0; right: 0; background: #132136; border-bottom: 1px solid rgba(0,201,167,0.12); padding: 1.5rem; gap: 1.2rem; }
+  .navbar-links.open { display: flex; }
+}
